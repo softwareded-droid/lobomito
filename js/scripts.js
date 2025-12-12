@@ -2,6 +2,10 @@
 /*                 HEADER                    */
 /* ========================================= */
 
+if (nombre === "" || usuario === "" || password === "") {
+    alert("Por favor completa todos los campos.");
+    return;
+  }
 
 /* ========================================= */
 /*                CONTENIDO                  */
