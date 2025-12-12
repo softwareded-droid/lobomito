@@ -51,3 +51,20 @@
 /*                  FOOTER                   */
 /* ========================================= */
 
+footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 50, 0.05);
+  border-top: 3px solid #00bfff;
+}
+
+.footer-links a {
+  color: #001f4d;
+  margin: 0 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer-links a:hover { color: #00bfff; }
+
