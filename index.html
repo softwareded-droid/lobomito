@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoadLab Interface</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========================================== -->
+  <!--                HEADER                      -->
+  <!-- ========================================== -->
+  <header>
+    <div class="top-bar">
+      <div class="logo">
+        <span class="load">Load</span><span class="lab">Lab</span>
+      </div>
+
+      <div class="menu">
+        <a href="labtech.html" class="menu-button">LabTech</a>
+        <a href="GenScan.html" class="menu-button">GenScan</a>
+        <a href="SimuLab.html" class="menu-button">SimuLab</a>
+        <a href="GenXpert.html" class="menu-button genxpert">GenXpert</a>
+        <button class="menu-button" id="btnLogin">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!--                MODAL LOGIN                 -->
+  <!-- ========================================== -->
+  <div class="modal-bg" id="modalLogin">
+    <div class="modal">
+      <h2>Iniciar Sesión</h2>
+
+      <input type="text" id="nombre" placeholder="Nombre completo" />
+      <input type="text" id="usuario" placeholder="Nombre de usuario" />
+      <input type="password" id="password" placeholder="Contraseña" />
+
+      <button class="btn-login" id="btnEnviar">Ingresar</button>
+      <button class="btn-close" id="btnCerrar">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!--                 CONTENIDO                  -->
+  <!-- ========================================== -->
+  <main>
+
+    <!-- Banner -->
+    <div class="full-banner">
+      <img src="ADN.jpg" alt="Estructura de ADN" />
+    </div>
+
+    <!-- Sección principal -->
+    <div class="content">
+      <div class="article">
+        <div class="text-block">
+          <div class="title-line"></div>
+          <h2>¿Qué es LoadLab?</h2>
+
+          <p class="description">
+            LoadLab es un laboratorio genético virtual diseñado para ofrecer una
+            experiencia educativa inmersiva...
+          </p>
+        </div>
+
+        <img src="holog.avif" alt="Persona trabajando">
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!--                 FOOTER                     -->
+  <!-- ========================================== -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="labtech.html">LabTech</a>
+      <a href="GenScan.html">GenScan</a>
+      <a href="SimuLab.html">SimuLab</a>
+      <a href="GenXpert.html">GenXpert</a>
+    </div>
+
+    <p>&copy; 2025 LoadLab. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js.js"></script>
+
+</body>
+</html>
